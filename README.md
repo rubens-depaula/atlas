@@ -1,23 +1,14 @@
-# Atlas
+# ATLAS
 
-Atlas é um projeto pessoal de longo prazo criado para reunir estudos, experimentos e soluções desenvolvidas ao longo da minha jornada como desenvolvedor.
+ATLAS é o back-end do meu laboratório doméstico. Ele representa dispositivos e o estado observado, com uma API e adaptadores para integrar hardware e serviços. O projeto faz parte do PANTHEON, meu ecossistema de projetos pessoais de automação.
 
-## Objetivos
+**Status:** em desenvolvimento, com código para integração com hardware e Spotify.
 
-- Aprender novas tecnologias na prática
-- Construir aplicações úteis
-- Centralizar automações e ferramentas pessoais
-- Evoluir continuamente a arquitetura do projeto
+## O que já está no repositório
 
-## Tecnologias (planejadas)
+- **ATLAS Desk** — adaptador para o painel físico e configuração do dispositivo. [Veja o adaptador](src/main/java/com/atlas/core/adapter/YellowBoardDeviceAdapter.java).
+- **Spotify** — conexão com a conta, consulta ao player e processamento da capa da faixa atual para exibição no painel. [Veja o controlador](src/main/java/com/atlas/core/spotify/SpotifyController.java) e o [serviço de imagens](src/main/java/com/atlas/core/spotify/SpotifyArtworkService.java).
 
-- Java
-- Spring Boot
-- PostgreSQL
-- Docker
-- REST API
-- GitHub Actions
+## Tecnologias
 
-## Status
-
-🚧 Em planejamento
+Java, Spring Boot, PostgreSQL e Flyway. A [classe de entrada](src/main/java/com/atlas/core/AtlasApplication.java) inicializa a aplicação Spring Boot. A configuração do banco de dados e do Flyway fica em `src/main/resources/application.properties`.
